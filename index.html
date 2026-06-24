@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO Anwendung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Meine TODOs</h1>
+        
+        <div class="suchbereich">
+            <input type="text" id="suchfeld" placeholder="TODOs durchsuchen...">
+        </div>
+
+        <div class="formularBereich">
+            <h2>Neues TODO</h2>
+            <form id="todoFormular">
+                <div class="formularGruppe">
+                    <label for="titel">Titel:</label>
+                    <input type="text" id="titel" maxlength="255" required>
+                </div>
+
+                <div class="formularGruppe">
+                    <label for="ereignis">Ist das ein Event?(Falls nicht- Ein task)</label>
+                    <input type="checkbox" id="ereignis">
+                </div>
+                <div class="formularGruppe">
+                    <label for="beschreibung">Beschreibung:</label>
+                    <textarea id="beschreibung" rows="4"></textarea>
+                </div>
+
+                
+                <div class="formularGruppe">
+                    <label for="autor">Autor (max 20 Zeichen):</label>
+                    <input type="text" id="autor" maxlength="20">
+                </div>
+
+                <div class="formularGruppe">
+                    <label for="kategorie">Kategorie:</label>
+                    <select id="kategorie">
+                        <option value="Sport">Sport</option>
+                        <option value="Reisen">Reisen</option>
+                        <option value="Restaurant">Restaurant</option>
+                        <option value="Schule">Schule</option>
+                    </select>
+                </div>
+
+                <div class="formularGruppe">
+                    <label for="wichtig">Wichtig:</label>
+                    <input type="checkbox" id="wichtig">
+                </div>
+
+                <div class="formularGruppe">
+                    <label for="dringend">Dringend:</label>
+                    <input type="checkbox" id="dringend">
+                </div>
+
+                <div class="formularGruppe">
+                    <label for="startdatum">Startdatum:</label>
+                    <input type="date" id="startdatum">
+                </div>
+
+                <div class="formularGruppe">
+                    <label for="enddatum">Endedatum:</label>
+                    <input type="date" id="enddatum">
+                </div>
+                <div class="formularGruppe">
+                    <label for="fortschritt">Fortschritt: <span id="fortschrittAnzeige">0</span>%</label>
+                    <input type="range" id="fortschritt" min="0" max="100" value="0">
+                </div>
+
+                <button type="submit">TODO hinzufügen</button>
+            </form>
+        </div>
+        <div class="todoListeBereich">
+            <h2>TODOs (<span id="todoAnzahl">0</span>)</h2>
+            <div id="todoListe"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
